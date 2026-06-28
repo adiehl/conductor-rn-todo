@@ -1,8 +1,13 @@
 export const colors = {
   primary: '#6C63FF',
-  bg: '#F8F9FA',
-  card: '#FFF',
+  primarySoft: '#ECEBFF',
+  bg: '#F5F7FB',
+  background: '#F5F7FB',
+  card: '#FFFFFF',
+  surface: '#FFFFFF',
   text: '#1A1A2E',
+  mutedText: '#667085',
+  border: '#D9DEF2',
   danger: '#EF4444',
   success: '#10B981',
 } as const;
