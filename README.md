@@ -1,6 +1,6 @@
 # conductor-rn-todo
 
-React Native / Expo Go todo-list app built by 3 Conductor v2 workers coordinated by an improved daemon.
+React Native / Expo Go todo-list app built by Conductor v3 with 11 security improvements.
 
 ## Build Split
 
